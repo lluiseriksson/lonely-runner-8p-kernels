@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[margin=0.8in]{geometry}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\title{\textbf{Constructive $8$-Runner Modulo-$8p$ Shift Kernels, Threshold Transitions, and Universal Bounds for the Lonely Runner Conjecture}}
+\author{Llu\'is Eriksson Autonomous Research Lab (\texttt{MSI} $\times$ OVH Limburgo)}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a constructive Lean~4.36.0 (\texttt{Init}-only, zero \texttt{sorry}, zero \texttt{Classical.choice}, zero \texttt{Mathlib}) and AST-pure zero-float exact-$\mathbb{Z}/\mathbb{Q}$ analysis of the Lonely Runner Conjecture focused on the critical first open $8$-runner ($k=7$) modulo-$8p$ covering branches of Rosenfeld and Left-to-Solve (\texttt{R1.H2.R1.H3}). We formalize the unconditional $3$-runner ($k=2$) theorem for all $0 < w_0 < w_1$ via Euclidean B\'ezout midpoint lifts, establish $2$-adic $4p$ and $c\cdot p$ impossibility walls together with palindromic symmetry $s \leftrightarrow 8p-s$, and prove via an unconditional $10$-interval partition that $\{1,\dots,7\}$ blocks every $s = 8r$ shift for all integers $n \ge 17$ with $8 \nmid n$. Across exhaustive $8p$-bitmask Chinese Remainder sweeps covering $1{,}165{,}136$ admissible $2$-adic configurations ($1 \le \#\mathrm{even} \le 5$, $\exists i, 8 \mid y_i$) per profile, we isolate exact counterexamples failing all $s \in [0, 8p-1]$ at $p \in \{11, 13, 17, 19, 23, 29\}$ (with a sharp $\{1,\dots,7\}$ failure collapse from $32$ at $p=19$ to $0$ across $p \in [23, 163]$, and rare sparse-blocker failures persisting to $p=29$), while exhibiting minimal rational denominators $q \in \{11, 13, 14, 16\} \neq 8p$ that satisfy $1/8$-loneliness unconditionally.
+\end{abstract}
+
+\section{Introduction and Pure-Integer Modular Formulation}
+For $k$ positive integer speeds $w = (w_0, \dots, w_{k-1}) \in \mathbb{N}_+^k$, Wills and Cusick's Lonely Runner Conjecture asserts the existence of a time $t \ge 0$ placing every runner at circular distance at least $1/(k+1)$ from~$0$. Equivalently, in pure integer arithmetic with zero floating-point approximation,
+\begin{equation}
+  \mathrm{isLonelyMod}(k, s, q, w) \;\Longleftrightarrow\;
+  0 < q \;\land\; \forall i < k,\; q \le (k+1)\bigl((s w_i) \bmod q\bigr) \le k q.
+\end{equation}
+For the first unresolved regime $k=7$ ($8$ total runners), recent finite-checking reductions \cite{tao2017} isolate primitive tuples covering all divisors $2 \le j \le 8$ (hence $1 \le \#\{i: 2 \mid y_i\} \le 5$ and $\exists i, 8 \mid y_i$) and reduce non-divisibility modulo a prime $p$ ($a_i \equiv y_i \bmod p \in [1, \lfloor p/2 \rfloor]$ with $a_0=1$) to finding a modular multiplier $s \in \{1, \dots, 8p-1\}$ with $p \le (s y_i \bmod 8p) \le 7p$.
+
+\section{Constructive Lean~4.36.0 Theorems}
+Every theorem in \texttt{lean/LonelyRunnerKernels.lean} builds under \texttt{leanprover/lean4:v4.36.0} with \texttt{-DwarningAsError=true}, no \texttt{Mathlib}, and zero \texttt{Classical.choice} across all $26$ exported theorems ($15$ axiom-free ground proofs, $4$ in \texttt{[propext]}, and $7$ in \texttt{[propext, Quot.sound]}).
+
+\begin{theorem}[Universal Interval Blocking of $\{1,\dots,7\}$]
+For every integer $n \ge 17$ with $8 \nmid n$ and every $r < n$, there exists $j \in \{1, \dots, 7\}$ such that either $8((rj)\bmod n) < n$ or $7n < 8((rj)\bmod n)$ (\texttt{universal\_1\_to\_7\_blocks\_8r\_all\_n}).
+\end{theorem}
+\noindent Conversely, whenever $8 \mid n$, $r = n/8$ places every $j \in \{1,\dots,7\}$ at $jn/8 \in [n/8, 7n/8]$ (checked across all $250$ multiples of $8$ in $[8, 2000]$ in \texttt{C04}).
+
+\begin{theorem}[2-Adic Obstructions, Symmetry, and Constructive $k=2$]
+Let $p > 0$ and $y : \mathbb{N} \to \mathbb{N}$.
+\begin{enumerate}
+  \item If $\exists i < 7, 2 \mid y_i$, then $\neg\,\mathrm{isLonelyMod}(7, 4p, 8p, y)$ (\texttt{shift\_4p\_impossible\_of\_exists\_even}).
+  \item If $\exists i < 7, 8 \mid y_i$, then $\forall c, \neg\,\mathrm{isLonelyMod}(7, cp, 8p, y)$ (\texttt{shift\_cp\_impossible\_of\_div8}).
+  \item For all $s < q$, $\mathrm{isLonelyMod}(k, s, q, w) \implies \mathrm{isLonelyMod}(k, q-s, q, w)$ (\texttt{isLonelyMod\_neg\_symm}), forcing minimal witnesses into $s^* < 4p$.
+  \item For all $0 < w_0 < w_1$, dividing by $g = \gcd(w_0, w_1)$ and taking $q = (w_0 + w_1)/g$ with $s_0 \equiv u^{-1}\lfloor q/2\rfloor \pmod q$ proves $\exists s, q,\,\mathrm{isLonelyMod}(2, s, q, (w_0, w_1))$ (\texttt{two\_runner\_always\_lonely}).
+\end{enumerate}
+\end{theorem}
+
+\section{Exact-\texorpdfstring{$8p$}{8p} CRT Phase Transitions and Rational Rescues}
+Using exact bitmask Chinese Remainder lifting inside \texttt{scripts/verify\_lonely\_runner.py} ($0$ floats, $0$ \texttt{ast.Div} nodes in \texttt{C16}), we exhaustively tested all $1{,}165{,}136$ admissible $2$-adic residue patterns $b \in \{0,\dots,7\}^7$ ($1 \le \#\mathrm{even} \le 5$, $0 \in b$). Figures~\ref{fig:fig1} and~\ref{fig:fig2} quantify the sharp collapse of $\{1,\dots,7\}$ failures from $p=11..19$ to $0$ across $p=23..163$, while Table~\ref{tab:counterexamples} lists all $6$ kernel-certified modulo-$8p$ counterexamples at $p \le 29$ together with their unblocked rational rescues.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{../figures/fig1_crt_rescue_threshold.png}
+  \caption{Left: Exact counts of unrescuable $2$-adic $8p$-shift patterns across $1{,}165{,}136$ configurations per prime. Right: Maximum minimal multiplier $s^*$ across all $15$ open Left-to-Solve frontier primes ($p \in [47, 163]$), strictly below the $4p$ half-circle wall.}
+  \label{fig:fig1}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Kernel-verified $8p$-shift counterexamples ($0$ valid shifts mod $8p$) and rational rescues (\texttt{C11}, Lean~\texttt{decide}).}
+\label{tab:counterexamples}
+\begin{tabular}{@{}rrlll@{}}
+\toprule
+$p$ & $8p$ & $a \bmod p$ & $y_{\mathrm{pos}}$ & Rescue $(s,q)$ \\
+\midrule
+11 & 88  & $[1,2,3,4,5,5,5]$   & $[56,24,80,48,16,49,137]$ & $(1, 13)$ \\
+13 & 104 & $[1,2,3,4,5,6,6]$   & $[40,2,68,17,44,19,84]$   & $(3, 16)$ \\
+17 & 136 & $[1,2,3,4,5,6,7]$   & $[120,104,88,72,56,57,41]$ & $(1, 16)$ \\
+19 & 152 & $[1,2,3,4,5,6,7]$   & $[96,97,136,80,24,120,121]$ & $(1, 13)$ \\
+23 & 184 & $[1,2,3,5,7,8,11]$  & $[1,140,141,97,53,54,80]$ & $(2, 11)$ \\
+29 & 232 & $[1,4,6,7,9,10,13]$ & $[204,120,209,181,125,97,158]$ & $(3, 14)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $p=23$, our exhaustive sweep across all $27$ minimal mod-$23$ blocking sets ($31{,}458{,}672$ configurations in \texttt{C09}) yields $23$ zero-failure profiles and only $20$ total failures across $4$ sparse blockers; at $p=29$, \texttt{C10} reveals $0$ failures on $\{1,\dots,7\}$ and $4$ sparse failures on $[1,4,6,7,9,10,13]$. Across all $15$ open Left-to-Solve primes $p \in [47, 163]$ (\texttt{C12}, $17{,}477{,}040$ configs), $\{1,\dots,7\}$ achieves $0$ failures with $\max s^* = 583 < 652$ at $p=163$. Figure~\ref{fig:fig3} contrasts blocked $8p$ moduli against verified rational rescues and extends to Rosenfeld coprime-sieved profiles (\texttt{C14}, subset $\gcd$-sum $\le 200 \ll 28^6 = 481{,}890{,}304$) and $k \in \{8,9,18\}$ witness bounds (\texttt{C15}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{../figures/fig2_blocking_census_symmetry.png}
+  \caption{Left: Minimal $s=8r$ blocking-set census mod $p$ ($p=11..37$) alongside $|\mathrm{good}(1)|$ survivors. Right: Palindromic symmetry $s \leftrightarrow 8p-s$ and forbidden $c\cdot p$ walls for $p \in \{19, 23, 47\}$.}
+  \label{fig:fig2}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{../figures/fig3_gap_spectrum_bounds.png}
+  \caption{Left: Blocked modulus $8p$ vs.\ minimal unblocked rational denominator $q$ across all $6$ counterexamples (\texttt{C11}). Right: Constructive witness denominators across $k=7$ Rosenfeld families (\texttt{C14}) and $k=8, 9, 18$ regimes (\texttt{C15}).}
+  \label{fig:fig3}
+\end{figure}
+
+\section{Adversarial Verification}
+All computations were executed remotely on OVH Limburgo: Lean~4.36.0 compiled in $12\mathrm{s}$ ($26/26$ theorems, zero \texttt{Classical.choice}), $16$ SHA-256 certificates matched \texttt{MANIFEST.json}, $65/65$ \texttt{pytest} checks passed ($0.18\mathrm{s}$), and $119/125$ single-coordinate $2$-adic perturbations near the $p \in \{19,23,29\}$ counterexamples restored modulo-$8p$ solvability (\texttt{C16}).
+
+\begin{thebibliography}{9}
+\bibitem{tao2017} T.~Tao, ``Some remarks on the lonely runner conjecture,'' \emph{Contrib. Discrete Math.}, 2018.
+\bibitem{bohman2001} T.~Bohman, R.~Holzman, and D.~Kleitman, ``Six lonely runners,'' \emph{Electron. J. Combin.}, 2001.
+\end{thebibliography}
+
+\end{document}

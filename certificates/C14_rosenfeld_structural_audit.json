@@ -1,0 +1,116 @@
+{
+  "audited_tuples": [
+    {
+      "covers_divisors_2_to_8": true,
+      "erase1_gcd_1": true,
+      "global_gcd_1": true,
+      "name": "rosenfeld minimal 5..17",
+      "prime_mult_ok": true,
+      "subset_gcd_sum": 188,
+      "w": [
+        5,
+        6,
+        7,
+        8,
+        11,
+        13,
+        17
+      ],
+      "within_c8_2_pow6": true,
+      "witness": [
+        1,
+        15
+      ]
+    },
+    {
+      "covers_divisors_2_to_8": true,
+      "erase1_gcd_1": true,
+      "global_gcd_1": true,
+      "name": "rosenfeld compact 6..13",
+      "prime_mult_ok": true,
+      "subset_gcd_sum": 196,
+      "w": [
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        17
+      ],
+      "within_c8_2_pow6": true,
+      "witness": [
+        1,
+        15
+      ]
+    },
+    {
+      "covers_divisors_2_to_8": true,
+      "erase1_gcd_1": true,
+      "global_gcd_1": true,
+      "name": "rosenfeld window 7..13",
+      "prime_mult_ok": true,
+      "subset_gcd_sum": 198,
+      "w": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "within_c8_2_pow6": true,
+      "witness": [
+        1,
+        15
+      ]
+    },
+    {
+      "covers_divisors_2_to_8": true,
+      "erase1_gcd_1": true,
+      "global_gcd_1": true,
+      "name": "rosenfeld lcm-split 8-12",
+      "prime_mult_ok": true,
+      "subset_gcd_sum": 184,
+      "w": [
+        3,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "within_c8_2_pow6": true,
+      "witness": [
+        1,
+        15
+      ]
+    },
+    {
+      "covers_divisors_2_to_8": true,
+      "erase1_gcd_1": true,
+      "global_gcd_1": true,
+      "name": "rosenfeld doubled-gap",
+      "prime_mult_ok": true,
+      "subset_gcd_sum": 200,
+      "w": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        16,
+        17
+      ],
+      "within_c8_2_pow6": true,
+      "witness": [
+        1,
+        11
+      ]
+    }
+  ],
+  "c8_2_pow6_ceiling": 481890304,
+  "certificate": "C14_rosenfeld_structural_audit"
+}

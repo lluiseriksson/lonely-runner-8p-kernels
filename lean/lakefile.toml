@@ -1,0 +1,6 @@
+name = "lonely_runner_kernels"
+defaultTargets = ["LonelyRunnerKernels"]
+
+[[lean_lib]]
+name = "LonelyRunnerKernels"
+moreLeanArgs = ["-DwarningAsError=true"]

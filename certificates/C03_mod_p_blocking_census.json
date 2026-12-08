@@ -1,0 +1,311 @@
+{
+  "certificate": "C03_mod_p_blocking_census",
+  "primes": [
+    {
+      "good1_count": 8,
+      "min_blocker_size": 4,
+      "minimal_blocking_sets": 1,
+      "p": 11,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "good1_count": 10,
+      "min_blocker_size": 5,
+      "minimal_blocking_sets": 1,
+      "p": 13,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "good1_count": 12,
+      "min_blocker_size": 3,
+      "minimal_blocking_sets": 12,
+      "p": 17,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "good1_count": 14,
+      "min_blocker_size": 4,
+      "minimal_blocking_sets": 18,
+      "p": 19,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          8
+        ]
+      ]
+    },
+    {
+      "good1_count": 18,
+      "min_blocker_size": 5,
+      "minimal_blocking_sets": 27,
+      "p": 23,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          11
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          8,
+          11
+        ]
+      ]
+    },
+    {
+      "good1_count": 22,
+      "min_blocker_size": 5,
+      "minimal_blocking_sets": 180,
+      "p": 29,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          14
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          11
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          12
+        ]
+      ]
+    },
+    {
+      "good1_count": 24,
+      "min_blocker_size": 5,
+      "minimal_blocking_sets": 112,
+      "p": 31,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          12
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          13
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          10,
+          13
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          13,
+          15
+        ]
+      ]
+    },
+    {
+      "good1_count": 28,
+      "min_blocker_size": 5,
+      "minimal_blocking_sets": 625,
+      "p": 37,
+      "sample_blockers": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          14
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          12
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          13
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7,
+          18
+        ]
+      ]
+    }
+  ]
+}

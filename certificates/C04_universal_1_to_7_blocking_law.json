@@ -1,0 +1,7 @@
+{
+  "certificate": "C04_universal_1_to_7_blocking_law",
+  "mult8_always_survive_count": 250,
+  "non_mult8_ge_17_checked": 1736,
+  "non_mult8_ge_17_exceptions": [],
+  "small_n_lt_17_with_survivors": []
+}

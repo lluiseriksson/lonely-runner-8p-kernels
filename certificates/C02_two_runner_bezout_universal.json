@@ -1,0 +1,12 @@
+{
+  "certificate": "C02_two_runner_bezout_universal",
+  "max_denominator_gq": 79,
+  "pairs_checked": 780,
+  "pairs_verified": 780,
+  "sample_max_witness": [
+    39,
+    40,
+    1,
+    79
+  ]
+}

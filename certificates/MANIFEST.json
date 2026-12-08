@@ -1,0 +1,103 @@
+{
+  "project": "lonely-runner-8p-kernels",
+  "ast_purity_required": true,
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "file": "C01_canonical_small_k_witnesses.json",
+      "sha256": "e66155fa76e89753c314bdc88b094f1eaff43cc21edfd6c04e26a7ca5a72857f",
+      "bytes": 3135,
+      "certificate": "C01_canonical_small_k_witnesses"
+    },
+    {
+      "file": "C02_two_runner_bezout_universal.json",
+      "sha256": "354e643076cb6c7f15c25d3f3e4c22d194e990021a3550370987cb5c74eec08a",
+      "bytes": 193,
+      "certificate": "C02_two_runner_bezout_universal"
+    },
+    {
+      "file": "C03_mod_p_blocking_census.json",
+      "sha256": "737c8b146fc3b19559d0b38ebe16ed896716367e362d4df05da8a5c57dcde3b4",
+      "bytes": 4244,
+      "certificate": "C03_mod_p_blocking_census"
+    },
+    {
+      "file": "C04_universal_1_to_7_blocking_law.json",
+      "sha256": "4e781a05ba175314ea8e3f1cd3b5726f26e6d48a2bf8c57c9e7acba82be7c082",
+      "bytes": 203,
+      "certificate": "C04_universal_1_to_7_blocking_law"
+    },
+    {
+      "file": "C05_p11_8p_crt_census.json",
+      "sha256": "aa7da0f13a9cd5cf7433afcf35de89cb141a239eb5890e30e26873f071a16614",
+      "bytes": 631,
+      "certificate": "C05_p11_8p_crt_census"
+    },
+    {
+      "file": "C06_p13_8p_crt_census.json",
+      "sha256": "d2d3a2f9cc0dd7895bbaa00f4ebb9e2759c23d16fec33ee0586b070752fa39f9",
+      "bytes": 631,
+      "certificate": "C06_p13_8p_crt_census"
+    },
+    {
+      "file": "C07_p17_8p_crt_census.json",
+      "sha256": "47b45ceaa589058ef5670cb38356f3fdde331c12e7880e32c24f7a7faee869e4",
+      "bytes": 631,
+      "certificate": "C07_p17_8p_crt_census"
+    },
+    {
+      "file": "C08_p19_8p_crt_census.json",
+      "sha256": "321346d77653e8bed15c1b8cf1448beefcad22dc1f1190326c5f829939a47b1a",
+      "bytes": 630,
+      "certificate": "C08_p19_8p_crt_census"
+    },
+    {
+      "file": "C09_p23_complete_27_blocker_sweep.json",
+      "sha256": "e37d9928145a4c6c6a990c3d9b062750b2fb3991d807f93bf5e7213024084bf2",
+      "bytes": 3349,
+      "certificate": "C09_p23_complete_27_blocker_sweep"
+    },
+    {
+      "file": "C10_p29_sparse_phase_boundary.json",
+      "sha256": "666c6eb1b762b401e6504f3889f22aabe27e41243347d1687592cd2c14830be7",
+      "bytes": 987,
+      "certificate": "C10_p29_sparse_phase_boundary"
+    },
+    {
+      "file": "C11_counterexamples_and_rational_rescues.json",
+      "sha256": "4024fe3e28dfa50eaa42cce8190ffc33a916e27e0095736d81c44b2b83c531a5",
+      "bytes": 3137,
+      "certificate": "C11_counterexamples_and_rational_rescues"
+    },
+    {
+      "file": "C12_lts_open_frontier_primes.json",
+      "sha256": "8fbacb70059c49cd8c3abd27e22262a06f938fb2ffb0155dfa49f1806f03bd1a",
+      "bytes": 6695,
+      "certificate": "C12_lts_open_frontier_primes"
+    },
+    {
+      "file": "C13_symmetry_and_2adic_walls.json",
+      "sha256": "10d4ded9123683632efb3b0bb4e667739e8b7addee13662622f1a24ea538af57",
+      "bytes": 188,
+      "certificate": "C13_symmetry_and_2adic_walls"
+    },
+    {
+      "file": "C14_rosenfeld_structural_audit.json",
+      "sha256": "2ffd5093b63a2851fd36b53e1d693fc997c425b95a09c43c989c01147e4e176e",
+      "bytes": 2053,
+      "certificate": "C14_rosenfeld_structural_audit"
+    },
+    {
+      "file": "C15_high_runner_k8_k9_k18.json",
+      "sha256": "83c9e1ea0a7b69e5fd460bc005089721507ba79fbbd8e3e9839f6d715cd5c0be",
+      "bytes": 2319,
+      "certificate": "C15_high_runner_k8_k9_k18"
+    },
+    {
+      "file": "C16_perturbation_rigidity_and_ast_audit.json",
+      "sha256": "c3c44b8ec1d921e9a23192af6672c72f507d9b938d047d4b980f5f6175509766",
+      "bytes": 731,
+      "certificate": "C16_perturbation_rigidity_and_ast_audit"
+    }
+  ]
+}

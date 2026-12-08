@@ -1,0 +1,251 @@
+{
+  "all_consecutive_verified": true,
+  "all_extras_verified": true,
+  "certificate": "C01_canonical_small_k_witnesses",
+  "consecutive_k1_to_k12": [
+    {
+      "k": 1,
+      "q": 2,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1
+      ]
+    },
+    {
+      "k": 2,
+      "q": 3,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2
+      ]
+    },
+    {
+      "k": 3,
+      "q": 4,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "k": 4,
+      "q": 5,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "k": 5,
+      "q": 6,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "k": 6,
+      "q": 7,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "k": 7,
+      "q": 8,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "k": 8,
+      "q": 9,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "k": 9,
+      "q": 10,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "k": 10,
+      "q": 11,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "k": 11,
+      "q": 12,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "k": 12,
+      "q": 13,
+      "s": 1,
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "structured_k7_families": [
+    {
+      "label": "k=7 coprime prime tail",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        11
+      ],
+      "witness": [
+        1,
+        8
+      ]
+    },
+    {
+      "label": "k=7 primes only",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "witness": [
+        1,
+        8
+      ]
+    },
+    {
+      "label": "k=7 geometric tail",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        15,
+        21
+      ],
+      "witness": [
+        2,
+        11
+      ]
+    },
+    {
+      "label": "k=7 binary gap",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "witness": [
+        3,
+        10
+      ]
+    }
+  ]
+}

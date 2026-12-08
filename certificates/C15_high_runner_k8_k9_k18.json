@@ -1,0 +1,181 @@
+{
+  "all_verified": true,
+  "cases": [
+    {
+      "k": 8,
+      "name": "k=8 consecutive",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "witness": [
+        1,
+        9
+      ]
+    },
+    {
+      "k": 8,
+      "name": "k=8 prime-tail",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "witness": [
+        1,
+        9
+      ]
+    },
+    {
+      "k": 8,
+      "name": "k=8 gap-perturbed",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        13
+      ],
+      "witness": [
+        3,
+        17
+      ]
+    },
+    {
+      "k": 9,
+      "name": "k=9 consecutive",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "witness": [
+        1,
+        10
+      ]
+    },
+    {
+      "k": 9,
+      "name": "k=9 prime-sieved",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        13
+      ],
+      "witness": [
+        1,
+        10
+      ]
+    },
+    {
+      "k": 9,
+      "name": "k=9 doubled-block",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        11,
+        13
+      ],
+      "witness": [
+        1,
+        10
+      ]
+    },
+    {
+      "k": 18,
+      "name": "k=18 LTS range 1..18",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "witness": [
+        1,
+        19
+      ]
+    },
+    {
+      "k": 18,
+      "name": "k=18 LTS tail shifted",
+      "verified": true,
+      "w": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "witness": [
+        37,
+        95
+      ]
+    }
+  ],
+  "certificate": "C15_high_runner_k8_k9_k18"
+}

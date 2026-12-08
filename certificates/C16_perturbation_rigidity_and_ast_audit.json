@@ -1,0 +1,33 @@
+{
+  "ast_purity": {
+    "ast_clean": true,
+    "banned_calls": [],
+    "banned_imports": [],
+    "div_nodes": 0,
+    "file": "verify_lonely_runner.py",
+    "float_consts": 0
+  },
+  "by_prime": [
+    {
+      "admissible_single_coord_flips": 41,
+      "p": 19,
+      "rescued_by_8p_shift": 35,
+      "still_blocked_in_8p": 6
+    },
+    {
+      "admissible_single_coord_flips": 42,
+      "p": 23,
+      "rescued_by_8p_shift": 42,
+      "still_blocked_in_8p": 0
+    },
+    {
+      "admissible_single_coord_flips": 42,
+      "p": 29,
+      "rescued_by_8p_shift": 42,
+      "still_blocked_in_8p": 0
+    }
+  ],
+  "certificate": "C16_perturbation_rigidity_and_ast_audit",
+  "perturbation_rescued_in_8p": 119,
+  "perturbation_total": 125
+}

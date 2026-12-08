@@ -1,0 +1,76 @@
+{
+  "certificate": "C10_p29_sparse_phase_boundary",
+  "consecutive_1_to_7_zero_fail": {
+    "a_mod_p": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fails": 0,
+    "half_8p_ceiling": 116,
+    "p": 29,
+    "rescued": 1165136,
+    "sample_failures": [],
+    "tested": 1165136,
+    "worst_min_s": 105
+  },
+  "sparse_blocker_failure": {
+    "a_mod_p": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13
+    ],
+    "fails": 4,
+    "half_8p_ceiling": 116,
+    "p": 29,
+    "rescued": 1165132,
+    "sample_failures": [
+      [
+        4,
+        0,
+        1,
+        5,
+        5,
+        1,
+        6
+      ],
+      [
+        4,
+        0,
+        3,
+        7,
+        7,
+        3,
+        2
+      ],
+      [
+        4,
+        0,
+        5,
+        1,
+        1,
+        5,
+        6
+      ],
+      [
+        4,
+        0,
+        7,
+        3,
+        3,
+        7,
+        2
+      ]
+    ],
+    "tested": 1165136,
+    "worst_min_s": 111
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "all_verified": true,
+  "cases": [
+    {
+      "a_mod_p": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "mod_8p": 88,
+      "p": 11,
+      "rational_witness": [
+        1,
+        13
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        56,
+        24,
+        80,
+        48,
+        16,
+        49,
+        137
+      ]
+    },
+    {
+      "a_mod_p": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        0,
+        2,
+        4,
+        1,
+        4,
+        3,
+        4
+      ],
+      "mod_8p": 104,
+      "p": 13,
+      "rational_witness": [
+        3,
+        16
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        40,
+        2,
+        68,
+        17,
+        44,
+        19,
+        84
+      ]
+    },
+    {
+      "a_mod_p": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "mod_8p": 136,
+      "p": 17,
+      "rational_witness": [
+        1,
+        16
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        120,
+        104,
+        88,
+        72,
+        56,
+        57,
+        41
+      ]
+    },
+    {
+      "a_mod_p": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "mod_8p": 152,
+      "p": 19,
+      "rational_witness": [
+        1,
+        13
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        96,
+        97,
+        136,
+        80,
+        24,
+        120,
+        121
+      ]
+    },
+    {
+      "a_mod_p": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        11
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        1,
+        4,
+        5,
+        1,
+        5,
+        6,
+        0
+      ],
+      "mod_8p": 184,
+      "p": 23,
+      "rational_witness": [
+        2,
+        11
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        1,
+        140,
+        141,
+        97,
+        53,
+        54,
+        80
+      ]
+    },
+    {
+      "a_mod_p": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13
+      ],
+      "all_shifts_mod_8p_fail": true,
+      "b_mod_8": [
+        4,
+        0,
+        1,
+        5,
+        5,
+        1,
+        6
+      ],
+      "mod_8p": 232,
+      "p": 29,
+      "rational_witness": [
+        3,
+        14
+      ],
+      "rational_witness_verified": true,
+      "y_pos": [
+        204,
+        120,
+        209,
+        181,
+        125,
+        97,
+        158
+      ]
+    }
+  ],
+  "certificate": "C11_counterexamples_and_rational_rescues"
+}
